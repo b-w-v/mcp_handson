@@ -2,7 +2,7 @@
   {
     "id": 1,
     "task": "trekking",
-    "completed": false
+    "completed": true
   },
   {
     "id": 2,

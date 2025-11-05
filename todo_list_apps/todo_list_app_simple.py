@@ -8,7 +8,7 @@ load_dotenv()
 # Create an MCP server
 mcp = FastMCP("ToDoListSimple")
 
-TASK_FILE = "/Users/dev/gitdir/mcp_demo_new/todo_list_apps/todo_tasks.json"
+TASK_FILE = "/Users/bwv/Desktop/mcp_server_demo/todo_list_apps/todo_tasks.json"
 
 def load_tasks():
     if not os.path.exists(TASK_FILE):
@@ -56,3 +56,6 @@ def list_tasks() -> str:
         status = "✅" if t["completed"] else "🕗"
         result.append(f"{t['id']}. {t['task']} {status}")
     return "\n".join(result)
+
+if __name__ == "__main__":
+    mcp.run()

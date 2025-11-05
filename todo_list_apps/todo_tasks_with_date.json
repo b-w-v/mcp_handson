@@ -10,5 +10,17 @@
     "task": "Trip",
     "completed": false,
     "due": "2025-06-28"
+  },
+  {
+    "id": 3,
+    "task": "Client meeting",
+    "completed": false,
+    "due": "2025-10-15"
+  },
+  {
+    "id": 4,
+    "task": "Trekking time",
+    "completed": false,
+    "due": "2025-10-30"
   }
 ]

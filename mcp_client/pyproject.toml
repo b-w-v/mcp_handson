@@ -1,0 +1,11 @@
+[project]
+name = "mcp-client"
+version = "0.1.0"
+description = "MCP Client for Browser Automation with Playwright"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "playwright>=1.48.0",
+    "mcp>=1.9.4",
+]
+

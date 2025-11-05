@@ -1,0 +1,273 @@
+<h1>Latest Trends and Implementation of Network Automation Using Agentic AI: Reference Models and Code Resources</h1>
+<hr>
+<h2>Abstract</h2>
+<p>Agentic AI represents a transformative advancement in network automation, enabling autonomous, goal-driven agents capable of perceiving, reasoning, planning, and acting within complex network environments. This report synthesizes the latest trends, architectural frameworks, implementation methodologies, and available open-source code repositories relevant to agentic AI in network automation. Key trends include hyperautomation, multi-agent collaboration via protocols like the Model Context Protocol (MCP), and cloud-native distributed orchestration. Reference models such as the 7-layered Agentic AI architecture and AgentNet for 6G networking provide conceptual blueprints, while practical SDKs like Strands Agents and projects like Agent_ISE offer hands-on development tools. Despite the nascent state of the field and limited academic literature, emerging industry resources and design patterns enable incremental development of self-evolving, adaptive network automation systems. This report offers a comprehensive guide for researchers and practitioners aiming to implement agentic AI-driven network automation solutions.</p>
+<hr>
+<h2>1. Introduction</h2>
+<p>Network automation has become indispensable for managing the increasing complexity, scale, and dynamism of modern communication infrastructures. Traditional automation approaches, often based on static scripting and rule-based workflows, struggle to cope with the demands of real-time decision-making, adaptive resource management, and fault mitigation in heterogeneous network environments.</p>
+<p><strong>Agentic AI</strong> introduces a paradigm shift by embedding autonomous, goal-oriented agents that can perceive network states, reason about objectives, plan actions, and execute tasks with minimal human intervention. These agents operate collaboratively, leveraging multi-agent communication protocols and foundation AI models to enable hyperautomation and continuous learning.</p>
+<p>This report addresses the following research questions:</p>
+<ul>
+<li>What are the latest trends in applying agentic AI to network automation?</li>
+<li>What reference architectures and models exist to guide system design?</li>
+<li>How can agentic AI-based network automation be implemented practically?</li>
+<li>What open-source code resources and SDKs are available to accelerate development?</li>
+</ul>
+<p>The significance of this inquiry lies in enabling resilient, scalable, and intelligent network operations that reduce operational costs, improve service quality, and adapt dynamically to evolving network conditions.</p>
+<p>The report is organized as follows: Section 2 reviews current trends; Section 3 presents reference architectures; Section 4 discusses implementation approaches; Section 5 summarizes key resources; Section 6 addresses limitations and future directions; Section 7 offers recommendations; Section 8 provides an example code snippet; and Section 9 lists references.</p>
+<hr>
+<h2>2. Latest Trends in Network Automation Using Agentic AI</h2>
+<p>Agentic AI in network automation is characterized by autonomous agents capable of sensing, reasoning, and acting within network environments. The following trends have emerged prominently:</p>
+<h3>2.1 Autonomous Multi-Agent Systems</h3>
+<p>Agentic AI systems deploy multiple autonomous agents that collaborate to manage complex network tasks. These agents communicate using protocols such as the <strong>Model Context Protocol (MCP)</strong>, enabling coordination, situational awareness, and distributed decision-making. This multi-agent collaboration supports scalability and robustness in network operations [1][2].</p>
+<h3>2.2 Hyperautomation and AI-Driven Orchestration</h3>
+<p>Beyond simple automation, hyperautomation integrates AI-driven orchestration frameworks that dynamically provision resources, perform predictive maintenance, triage alarms, and automate support ticket handling. This approach reduces manual intervention and accelerates response times [1][3].</p>
+<h3>2.3 Foundation Models as Interactive Knowledge Bases</h3>
+<p>Large pretrained generative AI models serve as interactive knowledge bases, providing agents with contextual understanding and reasoning capabilities. These foundation models enable agents to bootstrap task-specific knowledge and adapt to evolving network conditions [4].</p>
+<h3>2.4 Cloud-Native and Distributed Architectures</h3>
+<p>Scalable deployment of agentic AI leverages cloud-native technologies such as Kubernetes and Ray for container orchestration and distributed computing. This facilitates elastic scaling of multi-agent systems and integration with microservices architectures [5].</p>
+<h3>2.5 Trusted Agent Frameworks and Ethical Governance</h3>
+<p>Security, trustworthiness, and ethical AI governance are critical in autonomous network operations. Frameworks emphasize authentication, authorization, and compliance with ethical standards to ensure safe deployment of agentic AI agents [3][5].</p>
+<hr>
+<h2>3. Reference Architectures and Models</h2>
+<p>Several conceptual and practical reference models have been proposed to structure agentic AI systems for network automation.</p>
+<h3>3.1 The 7-Layered Agentic AI Reference Architecture</h3>
+<p>Ken Huang (2025) proposed a <strong>7-layered architecture</strong> that decomposes agentic AI systems into functional layers, ensuring modularity, security, and ethical governance [5]:</p>
+<table>
+<thead>
+<tr>
+<th>Layer Number</th>
+<th>Layer Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>Foundation Models</td>
+<td>Large pretrained AI models providing core knowledge and reasoning capabilities.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Data Operations</td>
+<td>Data ingestion, telemetry processing, and feature extraction from network sources.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Agent Frameworks</td>
+<td>Multi-agent orchestration, communication protocols (e.g., MCP), and agent lifecycle management.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Deployment Infrastructure</td>
+<td>Cloud-native platforms, container orchestration (Kubernetes, Ray), and scalable deployment.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Security and Governance</td>
+<td>Authentication, authorization, ethical AI controls, and compliance mechanisms.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Business Application Ecosystem</td>
+<td>Integration with network management systems, OSS/BSS, and business workflows.</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Monitoring and Feedback</td>
+<td>Continuous learning, performance monitoring, and adaptive feedback loops.</td>
+</tr>
+</tbody></table>
+<p>This layered model guides the design and implementation of robust agentic AI network automation systems.</p>
+<p><em>Reference:</em> <a href="https://kenhuangus.medium.com/7-layered-agentic-ai-reference-architecture-20276f83b7ee">7 Layered Agentic AI Reference Architecture</a> [5]</p>
+<hr>
+<h3>3.2 AgentNet for 6G Networking</h3>
+<p>The <strong>AgentNet</strong> framework (arXiv, 2025) applies agentic AI to 6G networks by using generative foundation models as interactive knowledge bases. It bootstraps embodied AI agents tailored to specific telecom tasks such as dynamic resource management and network slicing, illustrating advanced agentic AI applications in next-generation networks [4].</p>
+<p><em>Reference:</em> <a href="https://arxiv.org/html/2503.15764v1">Towards Agentic AI Networking in 6G</a> [4]</p>
+<hr>
+<h3>3.3 Dapr Agentic Cloud Ascent (DACA) Design Pattern</h3>
+<p>The <strong>Dapr Agentic Cloud Ascent (DACA)</strong> pattern provides a cloud-native blueprint for building scalable agentic AI systems. It leverages Dapr for microservice building blocks, Kubernetes for orchestration, and Ray for distributed computing. The repository includes notebooks, code, and learning materials applicable to network automation and other domains [6].</p>
+<p><em>Code &amp; Docs:</em> <a href="https://github.com/panaversity/learn-agentic-ai">Dapr Agentic Cloud Ascent GitHub</a> [6]</p>
+<hr>
+<h2>4. Implementation Approaches</h2>
+<h3>4.1 Core Components of Agentic AI Systems in Network Automation</h3>
+<p>Agentic AI systems typically comprise the following components:</p>
+<ul>
+<li><strong>Perception Modules:</strong> Ingest network telemetry, logs, alarms, and events to build situational awareness.</li>
+<li><strong>Reasoning Engines:</strong> Perform decision-making, planning, and goal management based on perceived data and policies.</li>
+<li><strong>Execution Units:</strong> Interface with network devices and management APIs to enact configuration changes or trigger workflows.</li>
+<li><strong>Multi-Agent Collaboration:</strong> Agents communicate and coordinate via protocols like MCP to handle distributed and complex tasks.</li>
+</ul>
+<p>This modular design supports extensibility and adaptability in diverse network environments [5][7].</p>
+<hr>
+<h3>4.2 Development Frameworks and SDKs</h3>
+<p>Several open-source frameworks and SDKs facilitate the development of agentic AI network automation solutions:</p>
+<ul>
+<li><p><strong>Strands Agents Python SDK:</strong> Provides APIs and frameworks for building, deploying, and managing multi-agent systems with MCP support. It supports agent lifecycle management, communication, and integration with custom tools [7].</p>
+<p><em>GitHub:</em> <a href="https://github.com/strands-agents/sdk-python" target="_blank">https://github.com/strands-agents/sdk-python</a> [7]</p>
+</li>
+<li><p><strong>Agent_ISE:</strong> Demonstrates a practical agentic AI CRUD implementation automating Cisco IOS network tasks. It showcases autonomous network configuration and management using agentic principles [8].</p>
+<p><em>GitHub:</em> <a href="https://github.com/automateyournetwork/Agent_ISE" target="_blank">https://github.com/automateyournetwork/Agent_ISE</a><br><em>Demo Video:</em> <a href="https://www.youtube.com/watch?v=8GwSIRGae10" target="_blank">https://www.youtube.com/watch?v=8GwSIRGae10</a> [8]</p>
+</li>
+<li><p><strong>500+ AI Agent Projects Collection:</strong> A curated repository of diverse AI agent projects, including multi-agent collaboration and automation frameworks, useful for inspiration or component reuse [9].</p>
+<p><em>GitHub:</em> <a href="https://github.com/ashishpatel26/500-AI-Agents-Projects" target="_blank">https://github.com/ashishpatel26/500-AI-Agents-Projects</a> [9]</p>
+</li>
+<li><p><strong>Advanced Agentic AI Workflow Automation:</strong> Guides and code integrating OpenAI Agents SDK, vector databases (Qdrant), and MCP servers for dynamic orchestration in network automation [10].</p>
+<p><em>Guide:</em> <a href="https://medium.com/rahasak/advanced-agentic-ai-workflow-automation-with-openai-agents-sdk-qdrant-google-github-mcp-servers-29fdd41a4fec" target="_blank">https://medium.com/rahasak/advanced-agentic-ai-workflow-automation-with-openai-agents-sdk-qdrant-google-github-mcp-servers-29fdd41a4fec</a> [10]</p>
+</li>
+</ul>
+<hr>
+<h3>4.3 Stepwise Implementation Outline</h3>
+<p>A practical approach to implementing agentic AI for network automation involves the following steps:</p>
+<ol>
+<li><p><strong>Integrate Foundation AI Models:</strong> Incorporate pretrained large language or foundation models to provide knowledge representation and reasoning capabilities.</p>
+</li>
+<li><p><strong>Develop Perception Pipelines:</strong> Build modules to ingest and preprocess network telemetry, logs, and event data.</p>
+</li>
+<li><p><strong>Implement Reasoning and Planning Engines:</strong> Design decision-making logic, goal management, and planning algorithms tailored to network tasks.</p>
+</li>
+<li><p><strong>Build Execution Interfaces:</strong> Connect to network devices and management systems via APIs, CLI automation tools, or SDKs.</p>
+</li>
+<li><p><strong>Enable Multi-Agent Collaboration:</strong> Use frameworks like Strands Agents and protocols like MCP to facilitate agent communication and coordination.</p>
+</li>
+<li><p><strong>Deploy on Cloud-Native Infrastructure:</strong> Utilize Kubernetes, Ray, or similar platforms for scalable, distributed deployment.</p>
+</li>
+<li><p><strong>Incorporate Security and Governance:</strong> Implement authentication, authorization, and ethical AI controls to ensure trustworthy operations.</p>
+</li>
+<li><p><strong>Monitor and Iterate:</strong> Establish feedback loops for continuous learning, performance monitoring, and system improvement.</p>
+</li>
+</ol>
+<p>This incremental approach allows manageable development and testing of agentic AI network automation systems [5][7][8].</p>
+<hr>
+<h2>5. Summary of Key Resources</h2>
+<table>
+<thead>
+<tr>
+<th>Resource Name</th>
+<th>Description</th>
+<th>Link</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>7 Layered Agentic AI Architecture</td>
+<td>Conceptual framework for agentic AI systems</td>
+<td><a href="https://kenhuangus.medium.com/7-layered-agentic-ai-reference-architecture-20276f83b7ee" target="_blank">https://kenhuangus.medium.com/7-layered-agentic-ai-reference-architecture-20276f83b7ee</a> [5]</td>
+</tr>
+<tr>
+<td>AgentNet for 6G Networking</td>
+<td>Generative foundation model framework for telecom</td>
+<td><a href="https://arxiv.org/html/2503.15764v1" target="_blank">https://arxiv.org/html/2503.15764v1</a> [4]</td>
+</tr>
+<tr>
+<td>Strands Agents Python SDK</td>
+<td>Multi-agent orchestration SDK</td>
+<td><a href="https://github.com/strands-agents/sdk-python" target="_blank">https://github.com/strands-agents/sdk-python</a> [7]</td>
+</tr>
+<tr>
+<td>Agent_ISE</td>
+<td>Agentic AI CRUD for Cisco IOS automation</td>
+<td><a href="https://github.com/automateyournetwork/Agent_ISE" target="_blank">https://github.com/automateyournetwork/Agent_ISE</a> [8]</td>
+</tr>
+<tr>
+<td>Dapr Agentic Cloud Ascent (DACA)</td>
+<td>Cloud-native agentic AI design pattern</td>
+<td><a href="https://github.com/panaversity/learn-agentic-ai" target="_blank">https://github.com/panaversity/learn-agentic-ai</a> [6]</td>
+</tr>
+<tr>
+<td>500+ AI Agent Projects</td>
+<td>Large curated AI agent project collection</td>
+<td><a href="https://github.com/ashishpatel26/500-AI-Agents-Projects" target="_blank">https://github.com/ashishpatel26/500-AI-Agents-Projects</a> [9]</td>
+</tr>
+<tr>
+<td>Advanced Agentic AI Workflow Guide</td>
+<td>Tutorial with code integrating OpenAI Agents SDK and MCP</td>
+<td><a href="https://medium.com/rahasak/advanced-agentic-ai-workflow-automation-with-openai-agents-sdk-qdrant-google-github-mcp-servers-29fdd41a4fec" target="_blank">https://medium.com/rahasak/advanced-agentic-ai-workflow-automation-with-openai-agents-sdk-qdrant-google-github-mcp-servers-29fdd41a4fec</a> [10]</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>6. Limitations and Future Directions</h2>
+<p>Despite promising advances, agentic AI for network automation remains an emerging field with several limitations:</p>
+<ul>
+<li><p><strong>Lack of Standardized Reference Models:</strong> No single, universally accepted agentic AI reference architecture or turnkey production system currently dominates the field.</p>
+</li>
+<li><p><strong>Proof-of-Concept Focus:</strong> Most available codebases and frameworks serve as prototypes, SDKs, or design patterns rather than fully integrated, production-grade solutions.</p>
+</li>
+<li><p><strong>Technical Complexity:</strong> Implementations often require expertise in cloud-native architectures, container orchestration, multi-agent protocols, and AI model integration.</p>
+</li>
+<li><p><strong>Sparse Academic Literature:</strong> Formal academic research specifically addressing agentic AI in network automation is limited; industry whitepapers, blogs, and open-source projects provide the richest insights.</p>
+</li>
+</ul>
+<p>Future research should focus on developing standardized frameworks, validating agentic AI systems in large-scale operational networks, and enhancing security and ethical governance mechanisms.</p>
+<hr>
+<h2>7. Recommendations for Practitioners</h2>
+<ul>
+<li><p><strong>Start Small:</strong> Gain hands-on experience with SDKs like Strands Agents or projects like Agent_ISE to understand agentic AI concepts and workflows.</p>
+</li>
+<li><p><strong>Study Reference Architectures:</strong> Use the 7-layered architecture as a blueprint for system design and modular development.</p>
+</li>
+<li><p><strong>Leverage Multi-Agent Protocols:</strong> Adopt MCP or similar standards to enable effective agent communication and collaboration.</p>
+</li>
+<li><p><strong>Incremental Development:</strong> Build perception and reasoning modules first, then add multi-agent orchestration and deployment layers.</p>
+</li>
+<li><p><strong>Monitor Industry Advances:</strong> Stay updated with evolving open-source projects, community contributions, and industry publications.</p>
+</li>
+<li><p><strong>Focus on Security and Ethics:</strong> Incorporate robust authentication, authorization, and ethical AI governance from the outset.</p>
+</li>
+</ul>
+<hr>
+<h2>8. Appendix: Example Code Snippet Using Strands Agents SDK (Python)</h2>
+<pre><code class="language-python">from strands_agents import Agent, MCPServer
+
+# Initialize MCP server for agent communication
+mcp_server = MCPServer(host=&#39;localhost&#39;, port=5000)
+mcp_server.start()
+
+# Define a simple network automation agent
+class NetworkAgent(Agent):
+    def perceive(self):
+        # Fetch network telemetry data (placeholder)
+        telemetry = self.get_telemetry()
+        return telemetry
+
+    def reason(self, perception):
+        # Simple decision logic (placeholder)
+        if perception.get(&#39;cpu_usage&#39;, 0) &gt; 80:
+            return &#39;scale_up_resources&#39;
+        return &#39;no_action&#39;
+
+    def act(self, decision):
+        if decision == &#39;scale_up_resources&#39;:
+            self.execute_network_command(&#39;scale up capacity&#39;)
+        else:
+            pass
+
+# Instantiate and run the agent
+agent = NetworkAgent(name=&#39;NetAutoAgent&#39;, mcp_server=mcp_server)
+agent.run()
+</code></pre>
+<p><em>Note:</em> This snippet illustrates the perception-reason-action cycle within a multi-agent framework using MCP for communication. Real implementations require integration with actual telemetry sources and network APIs.</p>
+<hr>
+<h2>9. References</h2>
+<ol>
+<li><p>ServiceNow, &quot;7 Agentic AI Trends To Watch for 2025,&quot; 2025.<br><a href="https://www.servicenow.com/uk/products/ai-agents/agentic-ai-trends.html" target="_blank">https://www.servicenow.com/uk/products/ai-agents/agentic-ai-trends.html</a></p>
+</li>
+<li><p>Tredence, &quot;AI-Powered Network Automation for Agile TMT Operations,&quot; 2025.<br><a href="https://www.tredence.com/blog/ai-in-network-automation" target="_blank">https://www.tredence.com/blog/ai-in-network-automation</a></p>
+</li>
+<li><p>The Fast Mode, &quot;Agentic AI and the Future of Network Operations,&quot; 2025.<br><a href="https://www.thefastmode.com/expert-opinion/44274-agentic-ai-and-the-future-of-network-operations" target="_blank">https://www.thefastmode.com/expert-opinion/44274-agentic-ai-and-the-future-of-network-operations</a></p>
+</li>
+<li><p>Y. Zhang et al., &quot;Towards Agentic AI Networking in 6G: A Generative Foundation Model,&quot; arXiv preprint, 2025.<br><a href="https://arxiv.org/html/2503.15764v1" target="_blank">https://arxiv.org/html/2503.15764v1</a></p>
+</li>
+<li><p>Ken Huang, &quot;7 Layered Agentic AI Reference Architecture,&quot; Medium, 2025.<br><a href="https://kenhuangus.medium.com/7-layered-agentic-ai-reference-architecture-20276f83b7ee" target="_blank">https://kenhuangus.medium.com/7-layered-agentic-ai-reference-architecture-20276f83b7ee</a></p>
+</li>
+<li><p>Panaversity, &quot;Dapr Agentic Cloud Ascent (DACA) Design Pattern,&quot; GitHub, 2025.<br><a href="https://github.com/panaversity/learn-agentic-ai" target="_blank">https://github.com/panaversity/learn-agentic-ai</a></p>
+</li>
+<li><p>Strands Agents Python SDK, GitHub Repository.<br><a href="https://github.com/strands-agents/sdk-python" target="_blank">https://github.com/strands-agents/sdk-python</a></p>
+</li>
+<li><p>AutomateYourNetwork, &quot;Agent_ISE: Agentic AI CRUD for Cisco IOS,&quot; GitHub Repository, 2025.<br><a href="https://github.com/automateyournetwork/Agent_ISE" target="_blank">https://github.com/automateyournetwork/Agent_ISE</a><br>Demo Video: <a href="https://www.youtube.com/watch?v=8GwSIRGae10" target="_blank">https://www.youtube.com/watch?v=8GwSIRGae10</a></p>
+</li>
+<li><p>Ashish Patel, &quot;500+ AI Agent Projects Collection,&quot; GitHub, 2025.<br><a href="https://github.com/ashishpatel26/500-AI-Agents-Projects" target="_blank">https://github.com/ashishpatel26/500-AI-Agents-Projects</a></p>
+</li>
+<li><p>Rahasak, &quot;Advanced Agentic AI Workflow Automation with OpenAI Agents SDK,&quot; Medium Guide, 2025.<br><a href="https://medium.com/rahasak/advanced-agentic-ai-workflow-automation-with-openai-agents-sdk-qdrant-google-github-mcp-servers-29fdd41a4fec" target="_blank">https://medium.com/rahasak/advanced-agentic-ai-workflow-automation-with-openai-agents-sdk-qdrant-google-github-mcp-servers-29fdd41a4fec</a></p>
+</li>
+</ol>
+<hr>
+<p><em>This report aims to provide a comprehensive, practical foundation for advancing research and development in agentic AI-driven network automation.</em></p>
